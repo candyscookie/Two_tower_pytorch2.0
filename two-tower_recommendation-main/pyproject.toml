@@ -1,0 +1,23 @@
+[project]
+name = "two-tower-recommendation"
+version = "0.1.0"
+description = "A production-grade Two-Tower Recommendation System covering the entire ML lifecycle: from architectural conception and feature engineering to robust MLOps implementation (Local-First)."
+authors = [{ name = "Jordão Fernandes de Andrade", email = "jordaoandrade@gmail.com" }]
+readme = "README.md"
+requires-python = ">=3.8,<3.13"
+dependencies = [
+    "matplotlib",
+    "pandas",
+    "pyarrow",
+    "scikit-learn",
+    "seaborn",
+    "numpy==1.23.5",
+    "torch>=2.0",
+    "shap",
+    "mlflow",
+    "catboost",
+    "optuna>=3.0",
+    "optuna-integration[catboost,mlflow]",
+    "tqdm",
+    "uv",
+]
